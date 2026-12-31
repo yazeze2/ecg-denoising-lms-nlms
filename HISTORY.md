@@ -34,9 +34,17 @@ git ls-tree 26683a93044f977768bb17fd0232e3b1d3191f59 -- School_Projects/ECG_SIGN
 
 ## Restoration in 2026
 
-The commit objects were recovered from a [surviving public snapshot](https://github.com/Tongsheng1999/ECG-SIGNAL-Pre-Processing-Using-NLMS-LMS-Adaptive-Filters/tree/e722167ca534ddf87c29bb8cf9b22b151c21630f) and checked against the two archive records. The original commit IDs, parents, timestamps and GitHub signatures are intact. GitHub reported all eight signatures as verified at restoration. The history establishes attribution and file continuity. It does not establish how a particular copy was created.
+The commit objects were recovered from a [surviving public snapshot](https://github.com/Tongsheng1999/ECG-SIGNAL-Pre-Processing-Using-NLMS-LMS-Adaptive-Filters/tree/e722167ca534ddf87c29bb8cf9b22b151c21630f) and checked against the two archive records. The original commit IDs, parents, timestamps and GitHub signatures are intact. The history establishes attribution and file continuity. It does not establish how a particular copy was created.
 
 The tag [original-2019](https://github.com/yazeze2/ecg-denoising-lms-nlms/tree/original-2019) marks the last original commit. Later commits move the files into `original/` and add documentation, a synthetic example and tests. Images linked from the old report are external to the Git tree.
+
+### Why the signature status differs
+
+On 30 December 2026, GitHub credited all eight commits to [@yazeze2](https://github.com/yazeze2) in both repositories. GitHub was the committer. For each commit, the ID, signed content and signature matched exactly across the two copies.
+
+GitHub's API reported `valid` for all eight signatures in the surviving copy and `expired_key` for all eight here. The latter means the signing key has expired. [GitHub stores verification records within each repository network](https://docs.github.com/en/authentication/managing-commit-signature-verification/about-commit-signature-verification#the-verification-record-is-scoped-to-its-repository-network), so an earlier verification can persist in one network. Re-signing would change the original commit IDs.
+
+For an example, compare the `author.login` and `commit.verification` fields for [the last commit here](https://api.github.com/repos/yazeze2/ecg-denoising-lms-nlms/commits/e722167ca534ddf87c29bb8cf9b22b151c21630f) and [the same commit in the surviving copy](https://api.github.com/repos/Tongsheng1999/ECG-SIGNAL-Pre-Processing-Using-NLMS-LMS-Adaptive-Filters/commits/e722167ca534ddf87c29bb8cf9b22b151c21630f).
 
 ### Check a full clone offline
 
