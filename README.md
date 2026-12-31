@@ -2,9 +2,9 @@
 
 **[Yohannes Azeze (@yazeze2)](https://github.com/yazeze2)** · [Original MATLAB report](original/README.md) · [Project history](HISTORY.md) · [Cite this project](CITATION.cff)
 
-How much noise can an adaptive filter remove from an electrocardiogram (ECG) while preserving the shape of each beat?
+Which adaptive filter better preserves the shape of an electrocardiogram (ECG) when the signal is noisy? In my original MATLAB report, normalized least mean squares (NLMS) scored higher. In the synthetic example below, least mean squares (LMS) scored higher. The two experiments differ in their input data, references and tuning.
 
-I explored this question in MATLAB using **least mean squares (LMS)** and **normalized least mean squares (NLMS)**. This repository preserves [my eight original commits from January 2019](https://github.com/yazeze2/ecg-denoising-lms-nlms/commits/original-2019/) and adds a small Python experiment you can run without downloading recordings.
+This repository preserves [my eight original commits from January 2019](https://github.com/yazeze2/ecg-denoising-lms-nlms/commits/original-2019/). You can [run the new Python comparison](#try-both-filters-on-the-same-signal) without downloading recordings or [check the original files against my academic archive](HISTORY.md).
 
 ## What the filters can learn
 
