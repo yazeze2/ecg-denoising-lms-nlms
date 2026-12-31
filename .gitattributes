@@ -1,0 +1,4 @@
+* text=auto eol=lf
+original/** -text
+"original/LMS Alg" linguist-language=MATLAB
+original/NLMS linguist-language=MATLAB

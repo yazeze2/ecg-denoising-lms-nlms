@@ -1,0 +1,15 @@
+cff-version: 1.2.0
+type: software
+message: "Please cite the project and the commit or tag you used."
+title: "ECG signal denoising with LMS and NLMS adaptive filters"
+authors:
+  - family-names: Azeze
+    given-names: Yohannes
+    website: "https://github.com/yazeze2"
+repository-code: "https://github.com/yazeze2/ecg-denoising-lms-nlms"
+keywords:
+  - electrocardiography
+  - signal processing
+  - adaptive filtering
+  - least mean squares
+  - normalized least mean squares

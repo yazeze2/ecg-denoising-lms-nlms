@@ -1,0 +1,10 @@
+__pycache__/
+*.py[cod]
+.venv/
+.env
+*.mat
+*.dat
+*.hea
+*.atr
+*.asv
+.DS_Store
